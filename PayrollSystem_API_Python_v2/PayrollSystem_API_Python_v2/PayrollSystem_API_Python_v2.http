@@ -1,0 +1,6 @@
+@PayrollSystem_API_Python_v2_HostAddress = http://localhost:5208
+
+GET {{PayrollSystem_API_Python_v2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

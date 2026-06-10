@@ -1,0 +1,267 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|c:\\users\\user\\desktop\\python assignment\\payrollsystem_api_python_v2\\payrollsystem_api_python_v2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|solutionrelative:payrollsystem_api_python_v2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|c:\\users\\user\\desktop\\python assignment\\payrollsystem_api_python_v2\\payrollsystem_api_python_v2\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|solutionrelative:payrollsystem_api_python_v2\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|c:\\users\\user\\desktop\\python assignment\\payrollsystem_api_python_v2\\payrollsystem_api_python_v2\\controllers\\leavecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|solutionrelative:payrollsystem_api_python_v2\\controllers\\leavecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|c:\\users\\user\\desktop\\python assignment\\payrollsystem_api_python_v2\\payrollsystem_api_python_v2\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|solutionrelative:payrollsystem_api_python_v2\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|c:\\users\\user\\desktop\\python assignment\\payrollsystem_api_python_v2\\payrollsystem_api_python_v2\\helpers\\simplesessionstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|solutionrelative:payrollsystem_api_python_v2\\helpers\\simplesessionstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|c:\\users\\user\\desktop\\python assignment\\payrollsystem_api_python_v2\\payrollsystem_api_python_v2\\helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|solutionrelative:payrollsystem_api_python_v2\\helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|c:\\users\\user\\desktop\\python assignment\\payrollsystem_api_python_v2\\payrollsystem_api_python_v2\\controllers\\payslipcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|solutionrelative:payrollsystem_api_python_v2\\controllers\\payslipcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|c:\\users\\user\\desktop\\python assignment\\payrollsystem_api_python_v2\\payrollsystem_api_python_v2\\controllers\\benefitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|solutionrelative:payrollsystem_api_python_v2\\controllers\\benefitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|c:\\users\\user\\desktop\\python assignment\\payrollsystem_api_python_v2\\payrollsystem_api_python_v2\\models\\payslip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|solutionrelative:payrollsystem_api_python_v2\\models\\payslip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|c:\\users\\user\\desktop\\python assignment\\payrollsystem_api_python_v2\\payrollsystem_api_python_v2\\models\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|solutionrelative:payrollsystem_api_python_v2\\models\\leaverequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|c:\\users\\user\\desktop\\python assignment\\payrollsystem_api_python_v2\\payrollsystem_api_python_v2\\models\\leavebalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|solutionrelative:payrollsystem_api_python_v2\\models\\leavebalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|c:\\users\\user\\desktop\\python assignment\\payrollsystem_api_python_v2\\payrollsystem_api_python_v2\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|solutionrelative:payrollsystem_api_python_v2\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|c:\\users\\user\\desktop\\python assignment\\payrollsystem_api_python_v2\\payrollsystem_api_python_v2\\models\\deduction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|solutionrelative:payrollsystem_api_python_v2\\models\\deduction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|c:\\users\\user\\desktop\\python assignment\\payrollsystem_api_python_v2\\payrollsystem_api_python_v2\\models\\benefit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E242F18-8234-F63B-D345-A726FF133261}|PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2.csproj|solutionrelative:payrollsystem_api_python_v2\\models\\benefit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\appsettings.json",
+              "RelativeDocumentMoniker": "PayrollSystem_API_Python_v2\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\appsettings.json",
+              "RelativeToolTip": "PayrollSystem_API_Python_v2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-10T08:01:54.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "PayrollSystem_API_Python_v2\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\AppDbContext.cs",
+              "RelativeToolTip": "PayrollSystem_API_Python_v2\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-10T08:01:48.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SimpleSessionStore.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Helpers\\SimpleSessionStore.cs",
+              "RelativeDocumentMoniker": "PayrollSystem_API_Python_v2\\Helpers\\SimpleSessionStore.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Helpers\\SimpleSessionStore.cs",
+              "RelativeToolTip": "PayrollSystem_API_Python_v2\\Helpers\\SimpleSessionStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T00:24:36.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Helpers\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "PayrollSystem_API_Python_v2\\Helpers\\PasswordHelper.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Helpers\\PasswordHelper.cs",
+              "RelativeToolTip": "PayrollSystem_API_Python_v2\\Helpers\\PasswordHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T00:24:32.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LeaveController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Controllers\\LeaveController.cs",
+              "RelativeDocumentMoniker": "PayrollSystem_API_Python_v2\\Controllers\\LeaveController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Controllers\\LeaveController.cs",
+              "RelativeToolTip": "PayrollSystem_API_Python_v2\\Controllers\\LeaveController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAIwGIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T00:24:20.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PayslipController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Controllers\\PayslipController.cs",
+              "RelativeDocumentMoniker": "PayrollSystem_API_Python_v2\\Controllers\\PayslipController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Controllers\\PayslipController.cs",
+              "RelativeToolTip": "PayrollSystem_API_Python_v2\\Controllers\\PayslipController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAADwv2oAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T00:23:20.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "PayrollSystem_API_Python_v2\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "PayrollSystem_API_Python_v2\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T00:05:29.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BenefitController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Controllers\\BenefitController.cs",
+              "RelativeDocumentMoniker": "PayrollSystem_API_Python_v2\\Controllers\\BenefitController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Controllers\\BenefitController.cs",
+              "RelativeToolTip": "PayrollSystem_API_Python_v2\\Controllers\\BenefitController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAiwCwAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T23:48:20.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Payslip.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Models\\Payslip.cs",
+              "RelativeDocumentMoniker": "PayrollSystem_API_Python_v2\\Models\\Payslip.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Models\\Payslip.cs",
+              "RelativeToolTip": "PayrollSystem_API_Python_v2\\Models\\Payslip.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T23:37:25.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LeaveRequest.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Models\\LeaveRequest.cs",
+              "RelativeDocumentMoniker": "PayrollSystem_API_Python_v2\\Models\\LeaveRequest.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Models\\LeaveRequest.cs",
+              "RelativeToolTip": "PayrollSystem_API_Python_v2\\Models\\LeaveRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T23:37:17.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LeaveBalance.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Models\\LeaveBalance.cs",
+              "RelativeDocumentMoniker": "PayrollSystem_API_Python_v2\\Models\\LeaveBalance.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Models\\LeaveBalance.cs",
+              "RelativeToolTip": "PayrollSystem_API_Python_v2\\Models\\LeaveBalance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T23:37:08.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "PayrollSystem_API_Python_v2\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Models\\Employee.cs",
+              "RelativeToolTip": "PayrollSystem_API_Python_v2\\Models\\Employee.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T23:37:05.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Deduction.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Models\\Deduction.cs",
+              "RelativeDocumentMoniker": "PayrollSystem_API_Python_v2\\Models\\Deduction.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Models\\Deduction.cs",
+              "RelativeToolTip": "PayrollSystem_API_Python_v2\\Models\\Deduction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T23:36:55.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Benefit.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Models\\Benefit.cs",
+              "RelativeDocumentMoniker": "PayrollSystem_API_Python_v2\\Models\\Benefit.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Python Assignment\\PayrollSystem_API_Python_v2\\PayrollSystem_API_Python_v2\\Models\\Benefit.cs",
+              "RelativeToolTip": "PayrollSystem_API_Python_v2\\Models\\Benefit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T23:36:24.197Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

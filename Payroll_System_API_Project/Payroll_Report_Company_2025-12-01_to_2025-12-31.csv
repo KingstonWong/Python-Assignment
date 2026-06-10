@@ -1,0 +1,15 @@
+DETAILED PAYROLL REPORT - Employee
+Period: 2025-12-01 → 2025-12-31
+Employee ID,Name,Gross Pay,EPF,SOCSO,EIS,Net Pay
+1,kevin ng,3000.0,330.0,15.0,6.0,2649.0
+
+DETAILED PAYROLL REPORT - Employer
+Period: 2025-12-01 → 2025-12-31
+Employee ID,Name,Gross Pay,EPF,SOCSO,EIS,Net Pay
+1,kevin ng,3000.0,360.0,52.5,6.0,2649.0
+
+EMPLOYER CONTRIBUTION SUMMARY
+Total EPF (Employer),360.0
+Total SOCSO (Employer),52.5
+Total EIS (Employer),6.0
+Total Company Cost,3418.5

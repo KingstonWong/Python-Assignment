@@ -1,0 +1,3 @@
+Employee ID,Name,Gross Pay,EPF,SOCSO,EIS,Other Deduction,Bonus,OT,Other Benefit,Net Pay
+1,kevin ng,3000.0,330.0,15.0,6.0,None,200.0,0,None,2849.0
+2,john fix,3000.0,330.0,15.0,6.0,loan: RM 100.00,0,0,None,2549.0
